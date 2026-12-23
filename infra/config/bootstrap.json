@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "repository": "gardusi-gustavo/package-docker",
+  "repository": "organization-oss/package-docker",
   "status": "staged",
   "bootstrapped_at": "2026-11-09T22:33:10Z",
   "security": {

@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "package-docker",
-  "organization": "gardusi-gustavo",
+  "organization": "organization-oss",
   "layer": 2,
   "kind": "package",
   "visibility": "public",

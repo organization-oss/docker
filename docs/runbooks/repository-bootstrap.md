@@ -10,7 +10,7 @@ Status: **staged locally**. GitHub-side rulesets are applied after the mirror ex
 
 ```json
 {
-  "repository": "gardusi-gustavo/package-docker",
+  "repository": "organization-oss/package-docker",
   "default_branch": "main",
   "required_approvals": 1,
   "squash_merge": true,
