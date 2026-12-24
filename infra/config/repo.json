@@ -164,6 +164,17 @@
         "allow_extensions": [
           ".py"
         ]
+      },
+      "infra/docker/games-api/": {
+        "allow_extensions": [
+          ".yml",
+          ".yaml",
+          ".dockerfile",
+          ".conf"
+        ],
+        "allow_names": [
+          "Caddyfile"
+        ]
       }
     },
     "forbid": [
