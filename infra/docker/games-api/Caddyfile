@@ -1,0 +1,14 @@
+{
+	admin off
+}
+
+:80 {
+	rate_limit {
+		zone per_ip {
+			key {remote_host}
+			events 60
+			window 1m
+		}
+	}
+	reverse_proxy api:8080
+}
